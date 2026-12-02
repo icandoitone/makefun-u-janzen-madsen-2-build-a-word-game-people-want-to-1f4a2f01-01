@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Fuseword — forge compound words from letter tiles. Find the seam: two words fused into one.">
+<title>Fuseword — The Compound Forge</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:,">
+</head>
+<body>
+  <main id="app" aria-label="Fuseword game">
+    <header class="topbar">
+      <h1 class="logo">FUSE<span>WORD</span></h1>
+      <p class="tagline">The Compound Forge — two words, one seam.</p>
+    </header>
+    <section id="screen" class="screen"></section>
+    <noscript><p style="text-align:center;font-weight:bold">Fuseword needs JavaScript to play.</p></noscript>
+    <footer class="foot">
+      <span id="score-line">Score 0</span>
+      <span id="round-line">Round 1 of 5</span>
+    </footer>
+  </main>
+  <script type="module" src="./src/boot.js"></script>
+</body>
+</html>
